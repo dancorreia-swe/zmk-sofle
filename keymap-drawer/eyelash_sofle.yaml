@@ -70,7 +70,7 @@ layers:
   - {t: Alt+1, s: Alt+!}
   - {t: Alt+2, s: Alt+@}
   - {t: Alt+3, s: Alt+#}
-  - {t: Alt+0, s: Alt+)}
+  - {t: Alt+4, s: Alt+$}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
   - {t: '$$mdi:transfer$$', type: trans}
@@ -97,7 +97,7 @@ layers:
   - $$mdi:apple-keyboard-option$$
   - $$mdi:apple-keyboard-control$$
   - $$mdi:apple-keyboard-shift$$
-  - {t: '$$mdi:transfer$$', type: trans}
+  - {t: Alt+Sft+=, s: Alt+Sft++}
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
@@ -108,9 +108,9 @@ layers:
   - {t: '$$mdi:transfer$$', type: trans}
   - Alt+A
   - Alt+C
-  - {t: Alt+/, s: 'Alt+?'}
   - {t: Alt+-, s: Alt+_}
   - {t: Alt+=, s: Alt++}
+  - {t: Alt+/, s: 'Alt+?'}
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
   - Ins
   - HOME
@@ -135,7 +135,7 @@ layers:
   - {t: Alt+1, s: Alt+!}
   - {t: Alt+2, s: Alt+@}
   - {t: Alt+3, s: Alt+#}
-  - {t: Alt+0, s: Alt+)}
+  - {t: Alt+4, s: Alt+$}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:menu-up$$', s: '$$mdi:mouse$$'}
   - {t: '$$mdi:transfer$$', type: trans}
